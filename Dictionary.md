@@ -16,51 +16,27 @@ Pops two values, adds them together, and pushes the result.
 
 ## ADDED
 
-Pops two values, adds them together, and pushes the result.
-
-*Synonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
-
-*Antonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
+See [ADD](#add)
 
 ## ADDING
 
-Pops two values, adds them together, and pushes the result.
-
-*Synonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
-
-*Antonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
+See [ADD](#add)
 
 ## ADDITION
 
-Pops two values, adds them together, and pushes the result.
-
-*Synonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
-
-*Antonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
+See [ADD](#add)
 
 ## ADDITIVE
 
-Pops two values, adds them together, and pushes the result.
-
-*Synonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
-
-*Antonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
+See [ADD](#add)
 
 ## ADDS
 
-Pops two values, adds them together, and pushes the result.
-
-*Synonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
-
-*Antonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
+See [ADD](#add)
 
 ## AGAIN
 
-Pops one value off the stack and pushes it twice, effectively duplicating the value.
-
-*Synonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
-
-*Antonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
+See [DUPLICATE](#duplicate)
 
 ## ASCII
 
@@ -72,43 +48,23 @@ Sets the IO flag to "character" mode. All subsequent input and output operations
 
 ## BEGAN
 
-Starting word. This marks the entrypoint of the program and, when executed backward, terminates the program.
-
-*Synonyms: [BEGAN](#began), [BEGIN](#begin), [BEGINNING](#beginning), [BEGINS](#begins), [BEGUN](#begun), [START](#start), [STARTED](#started), [STARTING](#starting), [STARTS](#starts)*
-
-*Antonyms: [END](#end), [ENDED](#ended), [ENDING](#ending), [ENDS](#ends), [FINISH](#finish), [FINISHED](#finished), [FINISHES](#finishes), [FINISHING](#finishing)*
+See [START](#start)
 
 ## BEGIN
 
-Starting word. This marks the entrypoint of the program and, when executed backward, terminates the program.
-
-*Synonyms: [BEGAN](#began), [BEGIN](#begin), [BEGINNING](#beginning), [BEGINS](#begins), [BEGUN](#begun), [START](#start), [STARTED](#started), [STARTING](#starting), [STARTS](#starts)*
-
-*Antonyms: [END](#end), [ENDED](#ended), [ENDING](#ending), [ENDS](#ends), [FINISH](#finish), [FINISHED](#finished), [FINISHES](#finishes), [FINISHING](#finishing)*
+See [START](#start)
 
 ## BEGINNING
 
-Starting word. This marks the entrypoint of the program and, when executed backward, terminates the program.
-
-*Synonyms: [BEGAN](#began), [BEGIN](#begin), [BEGINNING](#beginning), [BEGINS](#begins), [BEGUN](#begun), [START](#start), [STARTED](#started), [STARTING](#starting), [STARTS](#starts)*
-
-*Antonyms: [END](#end), [ENDED](#ended), [ENDING](#ending), [ENDS](#ends), [FINISH](#finish), [FINISHED](#finished), [FINISHES](#finishes), [FINISHING](#finishing)*
+See [START](#start)
 
 ## BEGINS
 
-Starting word. This marks the entrypoint of the program and, when executed backward, terminates the program.
-
-*Synonyms: [BEGAN](#began), [BEGIN](#begin), [BEGINNING](#beginning), [BEGINS](#begins), [BEGUN](#begun), [START](#start), [STARTED](#started), [STARTING](#starting), [STARTS](#starts)*
-
-*Antonyms: [END](#end), [ENDED](#ended), [ENDING](#ending), [ENDS](#ends), [FINISH](#finish), [FINISHED](#finished), [FINISHES](#finishes), [FINISHING](#finishing)*
+See [START](#start)
 
 ## BEGUN
 
-Starting word. This marks the entrypoint of the program and, when executed backward, terminates the program.
-
-*Synonyms: [BEGAN](#began), [BEGIN](#begin), [BEGINNING](#beginning), [BEGINS](#begins), [BEGUN](#begun), [START](#start), [STARTED](#started), [STARTING](#starting), [STARTS](#starts)*
-
-*Antonyms: [END](#end), [ENDED](#ended), [ENDING](#ending), [ENDS](#ends), [FINISH](#finish), [FINISHED](#finished), [FINISHES](#finishes), [FINISHING](#finishing)*
+See [START](#start)
 
 ## BRANCH
 
@@ -118,365 +74,195 @@ This instruction is a no-op when executed. However, during backtracking, this wo
 
 ## BRANCHED
 
-This instruction is a no-op when executed. However, during backtracking, this word will be ignored if the top value of the stack is zero. If used backwards, this word will be ignored if the top value of the stack is nonzero. If the stack is empty, a branch will never be taken, either forward or backward.
-
-*Synonyms: [BRANCH](#branch), [BRANCHED](#branched), [BRANCHES](#branches), [BRANCHING](#branching), [CONDITION](#condition), [CONDITIONAL](#conditional), [CONDITIONALLY](#conditionally), [CONDITIONALS](#conditionals), [CONDITIONS](#conditions), [IF](#if)*
+See [BRANCH](#branch)
 
 ## BRANCHES
 
-This instruction is a no-op when executed. However, during backtracking, this word will be ignored if the top value of the stack is zero. If used backwards, this word will be ignored if the top value of the stack is nonzero. If the stack is empty, a branch will never be taken, either forward or backward.
-
-*Synonyms: [BRANCH](#branch), [BRANCHED](#branched), [BRANCHES](#branches), [BRANCHING](#branching), [CONDITION](#condition), [CONDITIONAL](#conditional), [CONDITIONALLY](#conditionally), [CONDITIONALS](#conditionals), [CONDITIONS](#conditions), [IF](#if)*
+See [BRANCH](#branch)
 
 ## BRANCHING
 
-This instruction is a no-op when executed. However, during backtracking, this word will be ignored if the top value of the stack is zero. If used backwards, this word will be ignored if the top value of the stack is nonzero. If the stack is empty, a branch will never be taken, either forward or backward.
-
-*Synonyms: [BRANCH](#branch), [BRANCHED](#branched), [BRANCHES](#branches), [BRANCHING](#branching), [CONDITION](#condition), [CONDITIONAL](#conditional), [CONDITIONALLY](#conditionally), [CONDITIONALS](#conditionals), [CONDITIONS](#conditions), [IF](#if)*
+See [BRANCH](#branch)
 
 ## BY
 
-Pops two values and divides them. The top value is the divisor and the next value is the dividend. First, the quotient (truncated toward zero) is pushed, then the remainder of division is pushed onto the stack. In the case of division by zero, the program terminates with an error immediately.
-
-*Synonyms: [BY](#by), [DIVIDE](#divide), [DIVIDED](#divided), [DIVIDES](#divides), [DIVIDING](#dividing), [DIVISION](#division), [DIVISIONS](#divisions), [MODULO](#modulo), [QUOTIENT](#quotient), [REMAINDER](#remainder), [REMAINDERS](#remainders)*
-
-*Antonyms: [MULTIPLIED](#multiplied), [MULTIPLIES](#multiplies), [MULTIPLY](#multiply), [MULTIPLYING](#multiplying), [OF](#of), [TIMES](#times)*
+See [DIVIDE](#divide)
 
 ## CENTURY
 
-Pushes the literal number 100 onto the value stack. If executed backwards, pushes the literal number -100 onto the stack.
-
-*Synonyms: [CENTURY](#century), [HUNDRED](#hundred)*
+See [HUNDRED](#hundred)
 
 ## CHARACTER
 
-Sets the IO flag to "character" mode. All subsequent input and output operations will operate on characters.
-
-*Synonyms: [ASCII](#ascii), [CHARACTER](#character), [CHARACTERS](#characters), [STRING](#string), [STRINGS](#strings), [TEXT](#text), [TEXTS](#texts), [TEXTUAL](#textual), [TEXTUALLY](#textually)*
-
-*Antonyms: [INTEGER](#integer), [INTEGERS](#integers), [NUMBER](#number), [NUMBERS](#numbers), [NUMERICAL](#numerical), [NUMERICALLY](#numerically)*
+See [ASCII](#ascii)
 
 ## CHARACTERS
 
-Sets the IO flag to "character" mode. All subsequent input and output operations will operate on characters.
-
-*Synonyms: [ASCII](#ascii), [CHARACTER](#character), [CHARACTERS](#characters), [STRING](#string), [STRINGS](#strings), [TEXT](#text), [TEXTS](#texts), [TEXTUAL](#textual), [TEXTUALLY](#textually)*
-
-*Antonyms: [INTEGER](#integer), [INTEGERS](#integers), [NUMBER](#number), [NUMBERS](#numbers), [NUMERICAL](#numerical), [NUMERICALLY](#numerically)*
+See [ASCII](#ascii)
 
 ## CLONE
 
-Pops one value off the stack and pushes it twice, effectively duplicating the value.
-
-*Synonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
-
-*Antonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
+See [DUPLICATE](#duplicate)
 
 ## CLONED
 
-Pops one value off the stack and pushes it twice, effectively duplicating the value.
-
-*Synonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
-
-*Antonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
+See [DUPLICATE](#duplicate)
 
 ## CLONES
 
-Pops one value off the stack and pushes it twice, effectively duplicating the value.
-
-*Synonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
-
-*Antonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
+See [DUPLICATE](#duplicate)
 
 ## CLONING
 
-Pops one value off the stack and pushes it twice, effectively duplicating the value.
-
-*Synonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
-
-*Antonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
+See [DUPLICATE](#duplicate)
 
 ## COMBINE
 
-Pops two values, adds them together, and pushes the result.
-
-*Synonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
-
-*Antonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
+See [ADD](#add)
 
 ## COMBINED
 
-Pops two values, adds them together, and pushes the result.
-
-*Synonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
-
-*Antonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
+See [ADD](#add)
 
 ## COMBINES
 
-Pops two values, adds them together, and pushes the result.
-
-*Synonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
-
-*Antonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
+See [ADD](#add)
 
 ## COMBINING
 
-Pops two values, adds them together, and pushes the result.
-
-*Synonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
-
-*Antonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
+See [ADD](#add)
 
 ## CONDITION
 
-This instruction is a no-op when executed. However, during backtracking, this word will be ignored if the top value of the stack is zero. If used backwards, this word will be ignored if the top value of the stack is nonzero. If the stack is empty, a branch will never be taken, either forward or backward.
-
-*Synonyms: [BRANCH](#branch), [BRANCHED](#branched), [BRANCHES](#branches), [BRANCHING](#branching), [CONDITION](#condition), [CONDITIONAL](#conditional), [CONDITIONALLY](#conditionally), [CONDITIONALS](#conditionals), [CONDITIONS](#conditions), [IF](#if)*
+See [BRANCH](#branch)
 
 ## CONDITIONAL
 
-This instruction is a no-op when executed. However, during backtracking, this word will be ignored if the top value of the stack is zero. If used backwards, this word will be ignored if the top value of the stack is nonzero. If the stack is empty, a branch will never be taken, either forward or backward.
-
-*Synonyms: [BRANCH](#branch), [BRANCHED](#branched), [BRANCHES](#branches), [BRANCHING](#branching), [CONDITION](#condition), [CONDITIONAL](#conditional), [CONDITIONALLY](#conditionally), [CONDITIONALS](#conditionals), [CONDITIONS](#conditions), [IF](#if)*
+See [BRANCH](#branch)
 
 ## CONDITIONALLY
 
-This instruction is a no-op when executed. However, during backtracking, this word will be ignored if the top value of the stack is zero. If used backwards, this word will be ignored if the top value of the stack is nonzero. If the stack is empty, a branch will never be taken, either forward or backward.
-
-*Synonyms: [BRANCH](#branch), [BRANCHED](#branched), [BRANCHES](#branches), [BRANCHING](#branching), [CONDITION](#condition), [CONDITIONAL](#conditional), [CONDITIONALLY](#conditionally), [CONDITIONALS](#conditionals), [CONDITIONS](#conditions), [IF](#if)*
+See [BRANCH](#branch)
 
 ## CONDITIONALS
 
-This instruction is a no-op when executed. However, during backtracking, this word will be ignored if the top value of the stack is zero. If used backwards, this word will be ignored if the top value of the stack is nonzero. If the stack is empty, a branch will never be taken, either forward or backward.
-
-*Synonyms: [BRANCH](#branch), [BRANCHED](#branched), [BRANCHES](#branches), [BRANCHING](#branching), [CONDITION](#condition), [CONDITIONAL](#conditional), [CONDITIONALLY](#conditionally), [CONDITIONALS](#conditionals), [CONDITIONS](#conditions), [IF](#if)*
+See [BRANCH](#branch)
 
 ## CONDITIONS
 
-This instruction is a no-op when executed. However, during backtracking, this word will be ignored if the top value of the stack is zero. If used backwards, this word will be ignored if the top value of the stack is nonzero. If the stack is empty, a branch will never be taken, either forward or backward.
-
-*Synonyms: [BRANCH](#branch), [BRANCHED](#branched), [BRANCHES](#branches), [BRANCHING](#branching), [CONDITION](#condition), [CONDITIONAL](#conditional), [CONDITIONALLY](#conditionally), [CONDITIONALS](#conditionals), [CONDITIONS](#conditions), [IF](#if)*
+See [BRANCH](#branch)
 
 ## COPIED
 
-Pops one value off the stack and pushes it twice, effectively duplicating the value.
-
-*Synonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
-
-*Antonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
+See [DUPLICATE](#duplicate)
 
 ## COPIES
 
-Pops one value off the stack and pushes it twice, effectively duplicating the value.
-
-*Synonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
-
-*Antonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
+See [DUPLICATE](#duplicate)
 
 ## COPY
 
-Pops one value off the stack and pushes it twice, effectively duplicating the value.
-
-*Synonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
-
-*Antonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
+See [DUPLICATE](#duplicate)
 
 ## COPYING
 
-Pops one value off the stack and pushes it twice, effectively duplicating the value.
-
-*Synonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
-
-*Antonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
+See [DUPLICATE](#duplicate)
 
 ## DECADE
 
-Pushes the literal number 10 onto the value stack. If executed backwards, pushes the literal number -10 onto the stack.
-
-*Synonyms: [DECADE](#decade), [DECADES](#decades), [TEN](#ten)*
+See [TEN](#ten)
 
 ## DECADES
 
-Pushes the literal number 10 onto the value stack. If executed backwards, pushes the literal number -10 onto the stack.
-
-*Synonyms: [DECADE](#decade), [DECADES](#decades), [TEN](#ten)*
+See [TEN](#ten)
 
 ## DELETE
 
-Pops one value off the stack and discards it.
-
-*Synonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
-
-*Antonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
+See [POP](#pop)
 
 ## DELETED
 
-Pops one value off the stack and discards it.
-
-*Synonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
-
-*Antonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
+See [POP](#pop)
 
 ## DELETES
 
-Pops one value off the stack and discards it.
-
-*Synonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
-
-*Antonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
+See [POP](#pop)
 
 ## DELETING
 
-Pops one value off the stack and discards it.
-
-*Synonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
-
-*Antonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
+See [POP](#pop)
 
 ## DEPOSIT
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## DEPOSITED
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## DEPOSITING
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## DEPOSITS
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## DIFFER
 
-Pops two values, subtracts the first value popped from the second, and pushes the result.
-
-*Synonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
-
-*Antonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
+See [SUBTRACT](#subtract)
 
 ## DIFFERED
 
-Pops two values, subtracts the first value popped from the second, and pushes the result.
-
-*Synonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
-
-*Antonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
+See [SUBTRACT](#subtract)
 
 ## DIFFERENCE
 
-Pops two values, subtracts the first value popped from the second, and pushes the result.
-
-*Synonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
-
-*Antonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
+See [SUBTRACT](#subtract)
 
 ## DIFFERING
 
-Pops two values, subtracts the first value popped from the second, and pushes the result.
-
-*Synonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
-
-*Antonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
+See [SUBTRACT](#subtract)
 
 ## DIFFERS
 
-Pops two values, subtracts the first value popped from the second, and pushes the result.
-
-*Synonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
-
-*Antonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
+See [SUBTRACT](#subtract)
 
 ## DISCARD
 
-Pops one value off the stack and discards it.
-
-*Synonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
-
-*Antonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
+See [POP](#pop)
 
 ## DISCARDED
 
-Pops one value off the stack and discards it.
-
-*Synonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
-
-*Antonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
+See [POP](#pop)
 
 ## DISCARDING
 
-Pops one value off the stack and discards it.
-
-*Synonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
-
-*Antonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
+See [POP](#pop)
 
 ## DISCARDS
 
-Pops one value off the stack and discards it.
-
-*Synonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
-
-*Antonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
+See [POP](#pop)
 
 ## DISPLAY
 
-Pops the top of the value stack and prints it. If the IO flag is in character mode, a single character is printed, whose ASCII value is the top value on the stack. If the IO flag is in number mode, the value of the top of the stack is printed numerically in base 10.
-
-*Synonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
-
-*Antonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
+See [PRINT](#print)
 
 ## DISPLAYED
 
-Pops the top of the value stack and prints it. If the IO flag is in character mode, a single character is printed, whose ASCII value is the top value on the stack. If the IO flag is in number mode, the value of the top of the stack is printed numerically in base 10.
-
-*Synonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
-
-*Antonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
+See [PRINT](#print)
 
 ## DISPLAYING
 
-Pops the top of the value stack and prints it. If the IO flag is in character mode, a single character is printed, whose ASCII value is the top value on the stack. If the IO flag is in number mode, the value of the top of the stack is printed numerically in base 10.
-
-*Synonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
-
-*Antonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
+See [PRINT](#print)
 
 ## DISPLAYS
 
-Pops the top of the value stack and prints it. If the IO flag is in character mode, a single character is printed, whose ASCII value is the top value on the stack. If the IO flag is in number mode, the value of the top of the stack is printed numerically in base 10.
-
-*Synonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
-
-*Antonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
+See [PRINT](#print)
 
 ## DITTO
 
-Pops one value off the stack and pushes it twice, effectively duplicating the value.
-
-*Synonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
-
-*Antonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
+See [DUPLICATE](#duplicate)
 
 ## DIVIDE
 
@@ -488,61 +274,35 @@ Pops two values and divides them. The top value is the divisor and the next valu
 
 ## DIVIDED
 
-Pops two values and divides them. The top value is the divisor and the next value is the dividend. First, the quotient (truncated toward zero) is pushed, then the remainder of division is pushed onto the stack. In the case of division by zero, the program terminates with an error immediately.
-
-*Synonyms: [BY](#by), [DIVIDE](#divide), [DIVIDED](#divided), [DIVIDES](#divides), [DIVIDING](#dividing), [DIVISION](#division), [DIVISIONS](#divisions), [MODULO](#modulo), [QUOTIENT](#quotient), [REMAINDER](#remainder), [REMAINDERS](#remainders)*
-
-*Antonyms: [MULTIPLIED](#multiplied), [MULTIPLIES](#multiplies), [MULTIPLY](#multiply), [MULTIPLYING](#multiplying), [OF](#of), [TIMES](#times)*
+See [DIVIDE](#divide)
 
 ## DIVIDES
 
-Pops two values and divides them. The top value is the divisor and the next value is the dividend. First, the quotient (truncated toward zero) is pushed, then the remainder of division is pushed onto the stack. In the case of division by zero, the program terminates with an error immediately.
-
-*Synonyms: [BY](#by), [DIVIDE](#divide), [DIVIDED](#divided), [DIVIDES](#divides), [DIVIDING](#dividing), [DIVISION](#division), [DIVISIONS](#divisions), [MODULO](#modulo), [QUOTIENT](#quotient), [REMAINDER](#remainder), [REMAINDERS](#remainders)*
-
-*Antonyms: [MULTIPLIED](#multiplied), [MULTIPLIES](#multiplies), [MULTIPLY](#multiply), [MULTIPLYING](#multiplying), [OF](#of), [TIMES](#times)*
+See [DIVIDE](#divide)
 
 ## DIVIDING
 
-Pops two values and divides them. The top value is the divisor and the next value is the dividend. First, the quotient (truncated toward zero) is pushed, then the remainder of division is pushed onto the stack. In the case of division by zero, the program terminates with an error immediately.
-
-*Synonyms: [BY](#by), [DIVIDE](#divide), [DIVIDED](#divided), [DIVIDES](#divides), [DIVIDING](#dividing), [DIVISION](#division), [DIVISIONS](#divisions), [MODULO](#modulo), [QUOTIENT](#quotient), [REMAINDER](#remainder), [REMAINDERS](#remainders)*
-
-*Antonyms: [MULTIPLIED](#multiplied), [MULTIPLIES](#multiplies), [MULTIPLY](#multiply), [MULTIPLYING](#multiplying), [OF](#of), [TIMES](#times)*
+See [DIVIDE](#divide)
 
 ## DIVISION
 
-Pops two values and divides them. The top value is the divisor and the next value is the dividend. First, the quotient (truncated toward zero) is pushed, then the remainder of division is pushed onto the stack. In the case of division by zero, the program terminates with an error immediately.
-
-*Synonyms: [BY](#by), [DIVIDE](#divide), [DIVIDED](#divided), [DIVIDES](#divides), [DIVIDING](#dividing), [DIVISION](#division), [DIVISIONS](#divisions), [MODULO](#modulo), [QUOTIENT](#quotient), [REMAINDER](#remainder), [REMAINDERS](#remainders)*
-
-*Antonyms: [MULTIPLIED](#multiplied), [MULTIPLIES](#multiplies), [MULTIPLY](#multiply), [MULTIPLYING](#multiplying), [OF](#of), [TIMES](#times)*
+See [DIVIDE](#divide)
 
 ## DIVISIONS
 
-Pops two values and divides them. The top value is the divisor and the next value is the dividend. First, the quotient (truncated toward zero) is pushed, then the remainder of division is pushed onto the stack. In the case of division by zero, the program terminates with an error immediately.
-
-*Synonyms: [BY](#by), [DIVIDE](#divide), [DIVIDED](#divided), [DIVIDES](#divides), [DIVIDING](#dividing), [DIVISION](#division), [DIVISIONS](#divisions), [MODULO](#modulo), [QUOTIENT](#quotient), [REMAINDER](#remainder), [REMAINDERS](#remainders)*
-
-*Antonyms: [MULTIPLIED](#multiplied), [MULTIPLIES](#multiplies), [MULTIPLY](#multiply), [MULTIPLYING](#multiplying), [OF](#of), [TIMES](#times)*
+See [DIVIDE](#divide)
 
 ## DOUBLE
 
-Pushes the literal number 2 onto the value stack. If executed backwards, pushes the literal number -2 onto the stack.
-
-*Synonyms: [DOUBLE](#double), [DUO](#duo), [PAIR](#pair), [TWO](#two)*
+See [TWO](#two)
 
 ## DOZEN
 
-Pushes the literal number 12 onto the value stack. If executed backwards, pushes the literal number -12 onto the stack.
-
-*Synonyms: [DOZEN](#dozen), [TWELVE](#twelve)*
+See [TWELVE](#twelve)
 
 ## DUO
 
-Pushes the literal number 2 onto the value stack. If executed backwards, pushes the literal number -2 onto the stack.
-
-*Synonyms: [DOUBLE](#double), [DUO](#duo), [PAIR](#pair), [TWO](#two)*
+See [TWO](#two)
 
 ## DUPLICATE
 
@@ -554,27 +314,15 @@ Pops one value off the stack and pushes it twice, effectively duplicating the va
 
 ## DUPLICATED
 
-Pops one value off the stack and pushes it twice, effectively duplicating the value.
-
-*Synonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
-
-*Antonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
+See [DUPLICATE](#duplicate)
 
 ## DUPLICATES
 
-Pops one value off the stack and pushes it twice, effectively duplicating the value.
-
-*Synonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
-
-*Antonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
+See [DUPLICATE](#duplicate)
 
 ## DUPLICATING
 
-Pops one value off the stack and pushes it twice, effectively duplicating the value.
-
-*Synonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
-
-*Antonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
+See [DUPLICATE](#duplicate)
 
 ## EIGHT
 
@@ -602,19 +350,11 @@ Pushes the literal number 11 onto the value stack. If executed backwards, pushes
 
 ## EMPTINESS
 
-This instruction has no effect, whether executed forward or backward.
-
-*Synonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
-
-*Antonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
+See [NOTHING](#nothing)
 
 ## EMPTY
 
-This instruction has no effect, whether executed forward or backward.
-
-*Synonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
-
-*Antonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
+See [NOTHING](#nothing)
 
 ## END
 
@@ -626,91 +366,47 @@ Finishing word. This marks the entrypoint of the program (backwards) and, when e
 
 ## ENDED
 
-Finishing word. This marks the entrypoint of the program (backwards) and, when executed forward, terminates the program.
-
-*Synonyms: [END](#end), [ENDED](#ended), [ENDING](#ending), [ENDS](#ends), [FINISH](#finish), [FINISHED](#finished), [FINISHES](#finishes), [FINISHING](#finishing)*
-
-*Antonyms: [BEGAN](#began), [BEGIN](#begin), [BEGINNING](#beginning), [BEGINS](#begins), [BEGUN](#begun), [START](#start), [STARTED](#started), [STARTING](#starting), [STARTS](#starts)*
+See [END](#end)
 
 ## ENDING
 
-Finishing word. This marks the entrypoint of the program (backwards) and, when executed forward, terminates the program.
-
-*Synonyms: [END](#end), [ENDED](#ended), [ENDING](#ending), [ENDS](#ends), [FINISH](#finish), [FINISHED](#finished), [FINISHES](#finishes), [FINISHING](#finishing)*
-
-*Antonyms: [BEGAN](#began), [BEGIN](#begin), [BEGINNING](#beginning), [BEGINS](#begins), [BEGUN](#begun), [START](#start), [STARTED](#started), [STARTING](#starting), [STARTS](#starts)*
+See [END](#end)
 
 ## ENDS
 
-Finishing word. This marks the entrypoint of the program (backwards) and, when executed forward, terminates the program.
-
-*Synonyms: [END](#end), [ENDED](#ended), [ENDING](#ending), [ENDS](#ends), [FINISH](#finish), [FINISHED](#finished), [FINISHES](#finishes), [FINISHING](#finishing)*
-
-*Antonyms: [BEGAN](#began), [BEGIN](#begin), [BEGINNING](#beginning), [BEGINS](#begins), [BEGUN](#begun), [START](#start), [STARTED](#started), [STARTING](#starting), [STARTS](#starts)*
+See [END](#end)
 
 ## EXCHANGE
 
-Swaps the top two values on the value stack.
-
-*Synonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
-
-*Antonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
+See [SWAP](#swap)
 
 ## EXCHANGED
 
-Swaps the top two values on the value stack.
-
-*Synonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
-
-*Antonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
+See [SWAP](#swap)
 
 ## EXCHANGES
 
-Swaps the top two values on the value stack.
-
-*Synonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
-
-*Antonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
+See [SWAP](#swap)
 
 ## EXCHANGING
 
-Swaps the top two values on the value stack.
-
-*Synonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
-
-*Antonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
+See [SWAP](#swap)
 
 ## FETCH
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## FETCHED
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## FETCHES
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## FETCHING
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## FIFTEEN
 
@@ -726,35 +422,19 @@ Pushes the literal number 50 onto the value stack. If executed backwards, pushes
 
 ## FINISH
 
-Finishing word. This marks the entrypoint of the program (backwards) and, when executed forward, terminates the program.
-
-*Synonyms: [END](#end), [ENDED](#ended), [ENDING](#ending), [ENDS](#ends), [FINISH](#finish), [FINISHED](#finished), [FINISHES](#finishes), [FINISHING](#finishing)*
-
-*Antonyms: [BEGAN](#began), [BEGIN](#begin), [BEGINNING](#beginning), [BEGINS](#begins), [BEGUN](#begun), [START](#start), [STARTED](#started), [STARTING](#starting), [STARTS](#starts)*
+See [END](#end)
 
 ## FINISHED
 
-Finishing word. This marks the entrypoint of the program (backwards) and, when executed forward, terminates the program.
-
-*Synonyms: [END](#end), [ENDED](#ended), [ENDING](#ending), [ENDS](#ends), [FINISH](#finish), [FINISHED](#finished), [FINISHES](#finishes), [FINISHING](#finishing)*
-
-*Antonyms: [BEGAN](#began), [BEGIN](#begin), [BEGINNING](#beginning), [BEGINS](#begins), [BEGUN](#begun), [START](#start), [STARTED](#started), [STARTING](#starting), [STARTS](#starts)*
+See [END](#end)
 
 ## FINISHES
 
-Finishing word. This marks the entrypoint of the program (backwards) and, when executed forward, terminates the program.
-
-*Synonyms: [END](#end), [ENDED](#ended), [ENDING](#ending), [ENDS](#ends), [FINISH](#finish), [FINISHED](#finished), [FINISHES](#finishes), [FINISHING](#finishing)*
-
-*Antonyms: [BEGAN](#began), [BEGIN](#begin), [BEGINNING](#beginning), [BEGINS](#begins), [BEGUN](#begun), [START](#start), [STARTED](#started), [STARTING](#starting), [STARTS](#starts)*
+See [END](#end)
 
 ## FINISHING
 
-Finishing word. This marks the entrypoint of the program (backwards) and, when executed forward, terminates the program.
-
-*Synonyms: [END](#end), [ENDED](#ended), [ENDING](#ending), [ENDS](#ends), [FINISH](#finish), [FINISHED](#finished), [FINISHES](#finishes), [FINISHING](#finishing)*
-
-*Antonyms: [BEGAN](#began), [BEGIN](#begin), [BEGINNING](#beginning), [BEGINS](#begins), [BEGUN](#begun), [START](#start), [STARTED](#started), [STARTING](#starting), [STARTS](#starts)*
+See [END](#end)
 
 ## FIVE
 
@@ -764,41 +444,23 @@ Pushes the literal number 5 onto the value stack. If executed backwards, pushes 
 
 ## FLIP
 
-Swaps the top two values on the value stack.
-
-*Synonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
-
-*Antonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
+See [SWAP](#swap)
 
 ## FLIPPED
 
-Swaps the top two values on the value stack.
-
-*Synonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
-
-*Antonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
+See [SWAP](#swap)
 
 ## FLIPPING
 
-Swaps the top two values on the value stack.
-
-*Synonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
-
-*Antonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
+See [SWAP](#swap)
 
 ## FLIPS
 
-Swaps the top two values on the value stack.
-
-*Synonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
-
-*Antonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
+See [SWAP](#swap)
 
 ## FORTNIGHT
 
-Pushes the literal number 20 onto the value stack. If executed backwards, pushes the literal number -20 onto the stack.
-
-*Synonyms: [FORTNIGHT](#fortnight), [TWENTY](#twenty)*
+See [TWENTY](#twenty)
 
 ## FORTY
 
@@ -820,67 +482,35 @@ Pushes the literal number 14 onto the value stack. If executed backwards, pushes
 
 ## GET
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## GETS
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## GETTING
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## GOT
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## HOARD
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## HOARDED
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## HOARDING
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## HOARDS
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## HUNDRED
 
@@ -890,113 +520,59 @@ Pushes the literal number 100 onto the value stack. If executed backwards, pushe
 
 ## IF
 
-This instruction is a no-op when executed. However, during backtracking, this word will be ignored if the top value of the stack is zero. If used backwards, this word will be ignored if the top value of the stack is nonzero. If the stack is empty, a branch will never be taken, either forward or backward.
-
-*Synonyms: [BRANCH](#branch), [BRANCHED](#branched), [BRANCHES](#branches), [BRANCHING](#branching), [CONDITION](#condition), [CONDITIONAL](#conditional), [CONDITIONALLY](#conditionally), [CONDITIONALS](#conditionals), [CONDITIONS](#conditions), [IF](#if)*
+See [BRANCH](#branch)
 
 ## INPUT
 
-Reads input from the user and pushes it to the top of the value stack. If the IO flag is in character mode, a single character is read, and its ASCII value is pushed. If the IO flag is in number mode, a sequence of digits is read and their numerical value (in base 10) is pushed.
-
-*Synonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
-
-*Antonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
+See [SCAN](#scan)
 
 ## INPUTS
 
-Reads input from the user and pushes it to the top of the value stack. If the IO flag is in character mode, a single character is read, and its ASCII value is pushed. If the IO flag is in number mode, a sequence of digits is read and their numerical value (in base 10) is pushed.
-
-*Synonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
-
-*Antonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
+See [SCAN](#scan)
 
 ## INPUTTED
 
-Reads input from the user and pushes it to the top of the value stack. If the IO flag is in character mode, a single character is read, and its ASCII value is pushed. If the IO flag is in number mode, a sequence of digits is read and their numerical value (in base 10) is pushed.
-
-*Synonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
-
-*Antonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
+See [SCAN](#scan)
 
 ## INPUTTING
 
-Reads input from the user and pushes it to the top of the value stack. If the IO flag is in character mode, a single character is read, and its ASCII value is pushed. If the IO flag is in number mode, a sequence of digits is read and their numerical value (in base 10) is pushed.
-
-*Synonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
-
-*Antonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
+See [SCAN](#scan)
 
 ## INTEGER
 
-Sets the IO flag to "number" mode. All subsequent input and output operations will operate on integers.
-
-*Synonyms: [INTEGER](#integer), [INTEGERS](#integers), [NUMBER](#number), [NUMBERS](#numbers), [NUMERICAL](#numerical), [NUMERICALLY](#numerically)*
-
-*Antonyms: [ASCII](#ascii), [CHARACTER](#character), [CHARACTERS](#characters), [STRING](#string), [STRINGS](#strings), [TEXT](#text), [TEXTS](#texts), [TEXTUAL](#textual), [TEXTUALLY](#textually)*
+See [NUMBER](#number)
 
 ## INTEGERS
 
-Sets the IO flag to "number" mode. All subsequent input and output operations will operate on integers.
-
-*Synonyms: [INTEGER](#integer), [INTEGERS](#integers), [NUMBER](#number), [NUMBERS](#numbers), [NUMERICAL](#numerical), [NUMERICALLY](#numerically)*
-
-*Antonyms: [ASCII](#ascii), [CHARACTER](#character), [CHARACTERS](#characters), [STRING](#string), [STRINGS](#strings), [TEXT](#text), [TEXTS](#texts), [TEXTUAL](#textual), [TEXTUALLY](#textually)*
+See [NUMBER](#number)
 
 ## KEEP
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## KEEPING
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## KEEPS
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## KEPT
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## MODULO
 
-Pops two values and divides them. The top value is the divisor and the next value is the dividend. First, the quotient (truncated toward zero) is pushed, then the remainder of division is pushed onto the stack. In the case of division by zero, the program terminates with an error immediately.
-
-*Synonyms: [BY](#by), [DIVIDE](#divide), [DIVIDED](#divided), [DIVIDES](#divides), [DIVIDING](#dividing), [DIVISION](#division), [DIVISIONS](#divisions), [MODULO](#modulo), [QUOTIENT](#quotient), [REMAINDER](#remainder), [REMAINDERS](#remainders)*
-
-*Antonyms: [MULTIPLIED](#multiplied), [MULTIPLIES](#multiplies), [MULTIPLY](#multiply), [MULTIPLYING](#multiplying), [OF](#of), [TIMES](#times)*
+See [DIVIDE](#divide)
 
 ## MULTIPLIED
 
-Pops two values, multiplies them together, and pushes the result.
-
-*Synonyms: [MULTIPLIED](#multiplied), [MULTIPLIES](#multiplies), [MULTIPLY](#multiply), [MULTIPLYING](#multiplying), [OF](#of), [TIMES](#times)*
-
-*Antonyms: [BY](#by), [DIVIDE](#divide), [DIVIDED](#divided), [DIVIDES](#divides), [DIVIDING](#dividing), [DIVISION](#division), [DIVISIONS](#divisions), [MODULO](#modulo), [QUOTIENT](#quotient), [REMAINDER](#remainder), [REMAINDERS](#remainders)*
+See [MULTIPLY](#multiply)
 
 ## MULTIPLIES
 
-Pops two values, multiplies them together, and pushes the result.
-
-*Synonyms: [MULTIPLIED](#multiplied), [MULTIPLIES](#multiplies), [MULTIPLY](#multiply), [MULTIPLYING](#multiplying), [OF](#of), [TIMES](#times)*
-
-*Antonyms: [BY](#by), [DIVIDE](#divide), [DIVIDED](#divided), [DIVIDES](#divides), [DIVIDING](#dividing), [DIVISION](#division), [DIVISIONS](#divisions), [MODULO](#modulo), [QUOTIENT](#quotient), [REMAINDER](#remainder), [REMAINDERS](#remainders)*
+See [MULTIPLY](#multiply)
 
 ## MULTIPLY
 
@@ -1008,27 +584,15 @@ Pops two values, multiplies them together, and pushes the result.
 
 ## MULTIPLYING
 
-Pops two values, multiplies them together, and pushes the result.
-
-*Synonyms: [MULTIPLIED](#multiplied), [MULTIPLIES](#multiplies), [MULTIPLY](#multiply), [MULTIPLYING](#multiplying), [OF](#of), [TIMES](#times)*
-
-*Antonyms: [BY](#by), [DIVIDE](#divide), [DIVIDED](#divided), [DIVIDES](#divides), [DIVIDING](#dividing), [DIVISION](#division), [DIVISIONS](#divisions), [MODULO](#modulo), [QUOTIENT](#quotient), [REMAINDER](#remainder), [REMAINDERS](#remainders)*
+See [MULTIPLY](#multiply)
 
 ## NIL
 
-This instruction has no effect, whether executed forward or backward.
-
-*Synonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
-
-*Antonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
+See [NOTHING](#nothing)
 
 ## NILS
 
-This instruction has no effect, whether executed forward or backward.
-
-*Synonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
-
-*Antonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
+See [NOTHING](#nothing)
 
 ## NINE
 
@@ -1050,9 +614,7 @@ Pushes the literal number 90 onto the value stack. If executed backwards, pushes
 
 ## NONE
 
-Pushes the literal number 0 onto the value stack. If executed backwards, pushes the literal number 0 onto the stack.
-
-*Synonyms: [NONE](#none), [ZERO](#zero), [ZILCH](#zilch)*
+See [ZERO](#zero)
 
 ## NOTHING
 
@@ -1064,27 +626,15 @@ This instruction has no effect, whether executed forward or backward.
 
 ## NOTHINGNESS
 
-This instruction has no effect, whether executed forward or backward.
-
-*Synonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
-
-*Antonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
+See [NOTHING](#nothing)
 
 ## NULL
 
-This instruction has no effect, whether executed forward or backward.
-
-*Synonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
-
-*Antonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
+See [NOTHING](#nothing)
 
 ## NULLS
 
-This instruction has no effect, whether executed forward or backward.
-
-*Synonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
-
-*Antonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
+See [NOTHING](#nothing)
 
 ## NUMBER
 
@@ -1096,35 +646,19 @@ Sets the IO flag to "number" mode. All subsequent input and output operations wi
 
 ## NUMBERS
 
-Sets the IO flag to "number" mode. All subsequent input and output operations will operate on integers.
-
-*Synonyms: [INTEGER](#integer), [INTEGERS](#integers), [NUMBER](#number), [NUMBERS](#numbers), [NUMERICAL](#numerical), [NUMERICALLY](#numerically)*
-
-*Antonyms: [ASCII](#ascii), [CHARACTER](#character), [CHARACTERS](#characters), [STRING](#string), [STRINGS](#strings), [TEXT](#text), [TEXTS](#texts), [TEXTUAL](#textual), [TEXTUALLY](#textually)*
+See [NUMBER](#number)
 
 ## NUMERICAL
 
-Sets the IO flag to "number" mode. All subsequent input and output operations will operate on integers.
-
-*Synonyms: [INTEGER](#integer), [INTEGERS](#integers), [NUMBER](#number), [NUMBERS](#numbers), [NUMERICAL](#numerical), [NUMERICALLY](#numerically)*
-
-*Antonyms: [ASCII](#ascii), [CHARACTER](#character), [CHARACTERS](#characters), [STRING](#string), [STRINGS](#strings), [TEXT](#text), [TEXTS](#texts), [TEXTUAL](#textual), [TEXTUALLY](#textually)*
+See [NUMBER](#number)
 
 ## NUMERICALLY
 
-Sets the IO flag to "number" mode. All subsequent input and output operations will operate on integers.
-
-*Synonyms: [INTEGER](#integer), [INTEGERS](#integers), [NUMBER](#number), [NUMBERS](#numbers), [NUMERICAL](#numerical), [NUMERICALLY](#numerically)*
-
-*Antonyms: [ASCII](#ascii), [CHARACTER](#character), [CHARACTERS](#characters), [STRING](#string), [STRINGS](#strings), [TEXT](#text), [TEXTS](#texts), [TEXTUAL](#textual), [TEXTUALLY](#textually)*
+See [NUMBER](#number)
 
 ## OF
 
-Pops two values, multiplies them together, and pushes the result.
-
-*Synonyms: [MULTIPLIED](#multiplied), [MULTIPLIES](#multiplies), [MULTIPLY](#multiply), [MULTIPLYING](#multiplying), [OF](#of), [TIMES](#times)*
-
-*Antonyms: [BY](#by), [DIVIDE](#divide), [DIVIDED](#divided), [DIVIDES](#divides), [DIVIDING](#dividing), [DIVISION](#division), [DIVISIONS](#divisions), [MODULO](#modulo), [QUOTIENT](#quotient), [REMAINDER](#remainder), [REMAINDERS](#remainders)*
+See [MULTIPLY](#multiply)
 
 ## ONE
 
@@ -1134,41 +668,23 @@ Pushes the literal number 1 onto the value stack. If executed backwards, pushes 
 
 ## OUTPUT
 
-Pops the top of the value stack and prints it. If the IO flag is in character mode, a single character is printed, whose ASCII value is the top value on the stack. If the IO flag is in number mode, the value of the top of the stack is printed numerically in base 10.
-
-*Synonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
-
-*Antonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
+See [PRINT](#print)
 
 ## OUTPUTS
 
-Pops the top of the value stack and prints it. If the IO flag is in character mode, a single character is printed, whose ASCII value is the top value on the stack. If the IO flag is in number mode, the value of the top of the stack is printed numerically in base 10.
-
-*Synonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
-
-*Antonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
+See [PRINT](#print)
 
 ## OUTPUTTED
 
-Pops the top of the value stack and prints it. If the IO flag is in character mode, a single character is printed, whose ASCII value is the top value on the stack. If the IO flag is in number mode, the value of the top of the stack is printed numerically in base 10.
-
-*Synonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
-
-*Antonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
+See [PRINT](#print)
 
 ## OUTPUTTING
 
-Pops the top of the value stack and prints it. If the IO flag is in character mode, a single character is printed, whose ASCII value is the top value on the stack. If the IO flag is in number mode, the value of the top of the stack is printed numerically in base 10.
-
-*Synonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
-
-*Antonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
+See [PRINT](#print)
 
 ## PAIR
 
-Pushes the literal number 2 onto the value stack. If executed backwards, pushes the literal number -2 onto the stack.
-
-*Synonyms: [DOUBLE](#double), [DUO](#duo), [PAIR](#pair), [TWO](#two)*
+See [TWO](#two)
 
 ## POP
 
@@ -1180,27 +696,15 @@ Pops one value off the stack and discards it.
 
 ## POPPED
 
-Pops one value off the stack and discards it.
-
-*Synonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
-
-*Antonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
+See [POP](#pop)
 
 ## POPPING
 
-Pops one value off the stack and discards it.
-
-*Synonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
-
-*Antonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
+See [POP](#pop)
 
 ## POPS
 
-Pops one value off the stack and discards it.
-
-*Synonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
-
-*Antonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
+See [POP](#pop)
 
 ## PRINT
 
@@ -1212,57 +716,31 @@ Pops the top of the value stack and prints it. If the IO flag is in character mo
 
 ## PRINTED
 
-Pops the top of the value stack and prints it. If the IO flag is in character mode, a single character is printed, whose ASCII value is the top value on the stack. If the IO flag is in number mode, the value of the top of the stack is printed numerically in base 10.
-
-*Synonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
-
-*Antonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
+See [PRINT](#print)
 
 ## PRINTING
 
-Pops the top of the value stack and prints it. If the IO flag is in character mode, a single character is printed, whose ASCII value is the top value on the stack. If the IO flag is in number mode, the value of the top of the stack is printed numerically in base 10.
-
-*Synonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
-
-*Antonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
+See [PRINT](#print)
 
 ## PRINTS
 
-Pops the top of the value stack and prints it. If the IO flag is in character mode, a single character is printed, whose ASCII value is the top value on the stack. If the IO flag is in number mode, the value of the top of the stack is printed numerically in base 10.
-
-*Synonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
-
-*Antonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
+See [PRINT](#print)
 
 ## PUT
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## PUTS
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## PUTTING
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## QUADRUPLE
 
-Pushes the literal number 4 onto the value stack. If executed backwards, pushes the literal number -4 onto the stack.
-
-*Synonyms: [FOUR](#four), [QUADRUPLE](#quadruple)*
+See [FOUR](#four)
 
 ## QUARTER
 
@@ -1272,185 +750,95 @@ Pushes the literal number 25 onto the value stack. If executed backwards, pushes
 
 ## QUINTUPLE
 
-Pushes the literal number 5 onto the value stack. If executed backwards, pushes the literal number -5 onto the stack.
-
-*Synonyms: [FIVE](#five), [QUINTUPLE](#quintuple)*
+See [FIVE](#five)
 
 ## QUOTIENT
 
-Pops two values and divides them. The top value is the divisor and the next value is the dividend. First, the quotient (truncated toward zero) is pushed, then the remainder of division is pushed onto the stack. In the case of division by zero, the program terminates with an error immediately.
-
-*Synonyms: [BY](#by), [DIVIDE](#divide), [DIVIDED](#divided), [DIVIDES](#divides), [DIVIDING](#dividing), [DIVISION](#division), [DIVISIONS](#divisions), [MODULO](#modulo), [QUOTIENT](#quotient), [REMAINDER](#remainder), [REMAINDERS](#remainders)*
-
-*Antonyms: [MULTIPLIED](#multiplied), [MULTIPLIES](#multiplies), [MULTIPLY](#multiply), [MULTIPLYING](#multiplying), [OF](#of), [TIMES](#times)*
+See [DIVIDE](#divide)
 
 ## READ
 
-Reads input from the user and pushes it to the top of the value stack. If the IO flag is in character mode, a single character is read, and its ASCII value is pushed. If the IO flag is in number mode, a sequence of digits is read and their numerical value (in base 10) is pushed.
-
-*Synonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
-
-*Antonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
+See [SCAN](#scan)
 
 ## READING
 
-Reads input from the user and pushes it to the top of the value stack. If the IO flag is in character mode, a single character is read, and its ASCII value is pushed. If the IO flag is in number mode, a sequence of digits is read and their numerical value (in base 10) is pushed.
-
-*Synonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
-
-*Antonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
+See [SCAN](#scan)
 
 ## READS
 
-Reads input from the user and pushes it to the top of the value stack. If the IO flag is in character mode, a single character is read, and its ASCII value is pushed. If the IO flag is in number mode, a sequence of digits is read and their numerical value (in base 10) is pushed.
-
-*Synonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
-
-*Antonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
+See [SCAN](#scan)
 
 ## RECALL
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## RECALLED
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## RECALLING
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## RECALLS
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## RECLAIM
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## RECLAIMED
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## RECLAIMING
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## RECLAIMS
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## REMAINDER
 
-Pops two values and divides them. The top value is the divisor and the next value is the dividend. First, the quotient (truncated toward zero) is pushed, then the remainder of division is pushed onto the stack. In the case of division by zero, the program terminates with an error immediately.
-
-*Synonyms: [BY](#by), [DIVIDE](#divide), [DIVIDED](#divided), [DIVIDES](#divides), [DIVIDING](#dividing), [DIVISION](#division), [DIVISIONS](#divisions), [MODULO](#modulo), [QUOTIENT](#quotient), [REMAINDER](#remainder), [REMAINDERS](#remainders)*
-
-*Antonyms: [MULTIPLIED](#multiplied), [MULTIPLIES](#multiplies), [MULTIPLY](#multiply), [MULTIPLYING](#multiplying), [OF](#of), [TIMES](#times)*
+See [DIVIDE](#divide)
 
 ## REMAINDERS
 
-Pops two values and divides them. The top value is the divisor and the next value is the dividend. First, the quotient (truncated toward zero) is pushed, then the remainder of division is pushed onto the stack. In the case of division by zero, the program terminates with an error immediately.
-
-*Synonyms: [BY](#by), [DIVIDE](#divide), [DIVIDED](#divided), [DIVIDES](#divides), [DIVIDING](#dividing), [DIVISION](#division), [DIVISIONS](#divisions), [MODULO](#modulo), [QUOTIENT](#quotient), [REMAINDER](#remainder), [REMAINDERS](#remainders)*
-
-*Antonyms: [MULTIPLIED](#multiplied), [MULTIPLIES](#multiplies), [MULTIPLY](#multiply), [MULTIPLYING](#multiplying), [OF](#of), [TIMES](#times)*
+See [DIVIDE](#divide)
 
 ## REMOVE
 
-Pops one value off the stack and discards it.
-
-*Synonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
-
-*Antonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
+See [POP](#pop)
 
 ## REMOVED
 
-Pops one value off the stack and discards it.
-
-*Synonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
-
-*Antonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
+See [POP](#pop)
 
 ## REMOVES
 
-Pops one value off the stack and discards it.
-
-*Synonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
-
-*Antonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
+See [POP](#pop)
 
 ## REMOVING
 
-Pops one value off the stack and discards it.
-
-*Synonyms: [DELETE](#delete), [DELETED](#deleted), [DELETES](#deletes), [DELETING](#deleting), [DISCARD](#discard), [DISCARDED](#discarded), [DISCARDING](#discarding), [DISCARDS](#discards), [POP](#pop), [POPPED](#popped), [POPPING](#popping), [POPS](#pops), [REMOVE](#remove), [REMOVED](#removed), [REMOVES](#removes), [REMOVING](#removing)*
-
-*Antonyms: [AGAIN](#again), [CLONE](#clone), [CLONED](#cloned), [CLONES](#clones), [CLONING](#cloning), [COPIED](#copied), [COPIES](#copies), [COPY](#copy), [COPYING](#copying), [DITTO](#ditto), [DUPLICATE](#duplicate), [DUPLICATED](#duplicated), [DUPLICATES](#duplicates), [DUPLICATING](#duplicating)*
+See [POP](#pop)
 
 ## REST
 
-This instruction has no effect, whether executed forward or backward.
-
-*Synonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
-
-*Antonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
+See [NOTHING](#nothing)
 
 ## RESTED
 
-This instruction has no effect, whether executed forward or backward.
-
-*Synonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
-
-*Antonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
+See [NOTHING](#nothing)
 
 ## RESTING
 
-This instruction has no effect, whether executed forward or backward.
-
-*Synonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
-
-*Antonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
+See [NOTHING](#nothing)
 
 ## RESTS
 
-This instruction has no effect, whether executed forward or backward.
-
-*Synonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
-
-*Antonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
+See [NOTHING](#nothing)
 
 ## RETRIEVE
 
@@ -1462,27 +850,15 @@ Pops one value off the storage stack and pushes it onto the value stack.
 
 ## RETRIEVED
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## RETRIEVES
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## RETRIEVING
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## SCAN
 
@@ -1494,27 +870,15 @@ Reads input from the user and pushes it to the top of the value stack. If the IO
 
 ## SCANNED
 
-Reads input from the user and pushes it to the top of the value stack. If the IO flag is in character mode, a single character is read, and its ASCII value is pushed. If the IO flag is in number mode, a sequence of digits is read and their numerical value (in base 10) is pushed.
-
-*Synonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
-
-*Antonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
+See [SCAN](#scan)
 
 ## SCANNING
 
-Reads input from the user and pushes it to the top of the value stack. If the IO flag is in character mode, a single character is read, and its ASCII value is pushed. If the IO flag is in number mode, a sequence of digits is read and their numerical value (in base 10) is pushed.
-
-*Synonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
-
-*Antonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
+See [SCAN](#scan)
 
 ## SCANS
 
-Reads input from the user and pushes it to the top of the value stack. If the IO flag is in character mode, a single character is read, and its ASCII value is pushed. If the IO flag is in number mode, a sequence of digits is read and their numerical value (in base 10) is pushed.
-
-*Synonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
-
-*Antonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
+See [SCAN](#scan)
 
 ## SEVEN
 
@@ -1536,15 +900,11 @@ Pushes the literal number 70 onto the value stack. If executed backwards, pushes
 
 ## SINGLE
 
-Pushes the literal number 1 onto the value stack. If executed backwards, pushes the literal number -1 onto the stack.
-
-*Synonyms: [ONE](#one), [SINGLE](#single), [SINGULAR](#singular)*
+See [ONE](#one)
 
 ## SINGULAR
 
-Pushes the literal number 1 onto the value stack. If executed backwards, pushes the literal number -1 onto the stack.
-
-*Synonyms: [ONE](#one), [SINGLE](#single), [SINGULAR](#singular)*
+See [ONE](#one)
 
 ## SIX
 
@@ -1566,11 +926,7 @@ Pushes the literal number 60 onto the value stack. If executed backwards, pushes
 
 ## STANDBY
 
-This instruction has no effect, whether executed forward or backward.
-
-*Synonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
-
-*Antonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
+See [NOTHING](#nothing)
 
 ## START
 
@@ -1582,59 +938,31 @@ Starting word. This marks the entrypoint of the program and, when executed backw
 
 ## STARTED
 
-Starting word. This marks the entrypoint of the program and, when executed backward, terminates the program.
-
-*Synonyms: [BEGAN](#began), [BEGIN](#begin), [BEGINNING](#beginning), [BEGINS](#begins), [BEGUN](#begun), [START](#start), [STARTED](#started), [STARTING](#starting), [STARTS](#starts)*
-
-*Antonyms: [END](#end), [ENDED](#ended), [ENDING](#ending), [ENDS](#ends), [FINISH](#finish), [FINISHED](#finished), [FINISHES](#finishes), [FINISHING](#finishing)*
+See [START](#start)
 
 ## STARTING
 
-Starting word. This marks the entrypoint of the program and, when executed backward, terminates the program.
-
-*Synonyms: [BEGAN](#began), [BEGIN](#begin), [BEGINNING](#beginning), [BEGINS](#begins), [BEGUN](#begun), [START](#start), [STARTED](#started), [STARTING](#starting), [STARTS](#starts)*
-
-*Antonyms: [END](#end), [ENDED](#ended), [ENDING](#ending), [ENDS](#ends), [FINISH](#finish), [FINISHED](#finished), [FINISHES](#finishes), [FINISHING](#finishing)*
+See [START](#start)
 
 ## STARTS
 
-Starting word. This marks the entrypoint of the program and, when executed backward, terminates the program.
-
-*Synonyms: [BEGAN](#began), [BEGIN](#begin), [BEGINNING](#beginning), [BEGINS](#begins), [BEGUN](#begun), [START](#start), [STARTED](#started), [STARTING](#starting), [STARTS](#starts)*
-
-*Antonyms: [END](#end), [ENDED](#ended), [ENDING](#ending), [ENDS](#ends), [FINISH](#finish), [FINISHED](#finished), [FINISHES](#finishes), [FINISHING](#finishing)*
+See [START](#start)
 
 ## STASH
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## STASHED
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## STASHES
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## STASHING
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## STORE
 
@@ -1646,43 +974,23 @@ Pops one value off the value stack and pushes it onto the storage stack.
 
 ## STORED
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## STORES
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## STORING
 
-Pops one value off the value stack and pushes it onto the storage stack.
-
-*Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
-
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+See [STORE](#store)
 
 ## STRING
 
-Sets the IO flag to "character" mode. All subsequent input and output operations will operate on characters.
-
-*Synonyms: [ASCII](#ascii), [CHARACTER](#character), [CHARACTERS](#characters), [STRING](#string), [STRINGS](#strings), [TEXT](#text), [TEXTS](#texts), [TEXTUAL](#textual), [TEXTUALLY](#textually)*
-
-*Antonyms: [INTEGER](#integer), [INTEGERS](#integers), [NUMBER](#number), [NUMBERS](#numbers), [NUMERICAL](#numerical), [NUMERICALLY](#numerically)*
+See [ASCII](#ascii)
 
 ## STRINGS
 
-Sets the IO flag to "character" mode. All subsequent input and output operations will operate on characters.
-
-*Synonyms: [ASCII](#ascii), [CHARACTER](#character), [CHARACTERS](#characters), [STRING](#string), [STRINGS](#strings), [TEXT](#text), [TEXTS](#texts), [TEXTUAL](#textual), [TEXTUALLY](#textually)*
-
-*Antonyms: [INTEGER](#integer), [INTEGERS](#integers), [NUMBER](#number), [NUMBERS](#numbers), [NUMERICAL](#numerical), [NUMERICALLY](#numerically)*
+See [ASCII](#ascii)
 
 ## SUBTRACT
 
@@ -1694,67 +1002,35 @@ Pops two values, subtracts the first value popped from the second, and pushes th
 
 ## SUBTRACTED
 
-Pops two values, subtracts the first value popped from the second, and pushes the result.
-
-*Synonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
-
-*Antonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
+See [SUBTRACT](#subtract)
 
 ## SUBTRACTING
 
-Pops two values, subtracts the first value popped from the second, and pushes the result.
-
-*Synonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
-
-*Antonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
+See [SUBTRACT](#subtract)
 
 ## SUBTRACTION
 
-Pops two values, subtracts the first value popped from the second, and pushes the result.
-
-*Synonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
-
-*Antonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
+See [SUBTRACT](#subtract)
 
 ## SUBTRACTS
 
-Pops two values, subtracts the first value popped from the second, and pushes the result.
-
-*Synonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
-
-*Antonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
+See [SUBTRACT](#subtract)
 
 ## SUM
 
-Pops two values, adds them together, and pushes the result.
-
-*Synonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
-
-*Antonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
+See [ADD](#add)
 
 ## SUMMED
 
-Pops two values, adds them together, and pushes the result.
-
-*Synonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
-
-*Antonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
+See [ADD](#add)
 
 ## SUMMING
 
-Pops two values, adds them together, and pushes the result.
-
-*Synonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
-
-*Antonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
+See [ADD](#add)
 
 ## SUMS
 
-Pops two values, adds them together, and pushes the result.
-
-*Synonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
-
-*Antonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
+See [ADD](#add)
 
 ## SWAP
 
@@ -1766,59 +1042,31 @@ Swaps the top two values on the value stack.
 
 ## SWAPPED
 
-Swaps the top two values on the value stack.
-
-*Synonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
-
-*Antonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
+See [SWAP](#swap)
 
 ## SWAPPING
 
-Swaps the top two values on the value stack.
-
-*Synonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
-
-*Antonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
+See [SWAP](#swap)
 
 ## SWAPS
 
-Swaps the top two values on the value stack.
-
-*Synonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
-
-*Antonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
+See [SWAP](#swap)
 
 ## SWITCH
 
-Swaps the top two values on the value stack.
-
-*Synonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
-
-*Antonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
+See [SWAP](#swap)
 
 ## SWITCHED
 
-Swaps the top two values on the value stack.
-
-*Synonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
-
-*Antonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
+See [SWAP](#swap)
 
 ## SWITCHES
 
-Swaps the top two values on the value stack.
-
-*Synonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
-
-*Antonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
+See [SWAP](#swap)
 
 ## SWITCHING
 
-Swaps the top two values on the value stack.
-
-*Synonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
-
-*Antonyms: [EXCHANGE](#exchange), [EXCHANGED](#exchanged), [EXCHANGES](#exchanges), [EXCHANGING](#exchanging), [FLIP](#flip), [FLIPPED](#flipped), [FLIPPING](#flipping), [FLIPS](#flips), [SWAP](#swap), [SWAPPED](#swapped), [SWAPPING](#swapping), [SWAPS](#swaps), [SWITCH](#switch), [SWITCHED](#switched), [SWITCHES](#switches), [SWITCHING](#switching)*
+See [SWAP](#swap)
 
 ## TEN
 
@@ -1828,35 +1076,19 @@ Pushes the literal number 10 onto the value stack. If executed backwards, pushes
 
 ## TEXT
 
-Sets the IO flag to "character" mode. All subsequent input and output operations will operate on characters.
-
-*Synonyms: [ASCII](#ascii), [CHARACTER](#character), [CHARACTERS](#characters), [STRING](#string), [STRINGS](#strings), [TEXT](#text), [TEXTS](#texts), [TEXTUAL](#textual), [TEXTUALLY](#textually)*
-
-*Antonyms: [INTEGER](#integer), [INTEGERS](#integers), [NUMBER](#number), [NUMBERS](#numbers), [NUMERICAL](#numerical), [NUMERICALLY](#numerically)*
+See [ASCII](#ascii)
 
 ## TEXTS
 
-Sets the IO flag to "character" mode. All subsequent input and output operations will operate on characters.
-
-*Synonyms: [ASCII](#ascii), [CHARACTER](#character), [CHARACTERS](#characters), [STRING](#string), [STRINGS](#strings), [TEXT](#text), [TEXTS](#texts), [TEXTUAL](#textual), [TEXTUALLY](#textually)*
-
-*Antonyms: [INTEGER](#integer), [INTEGERS](#integers), [NUMBER](#number), [NUMBERS](#numbers), [NUMERICAL](#numerical), [NUMERICALLY](#numerically)*
+See [ASCII](#ascii)
 
 ## TEXTUAL
 
-Sets the IO flag to "character" mode. All subsequent input and output operations will operate on characters.
-
-*Synonyms: [ASCII](#ascii), [CHARACTER](#character), [CHARACTERS](#characters), [STRING](#string), [STRINGS](#strings), [TEXT](#text), [TEXTS](#texts), [TEXTUAL](#textual), [TEXTUALLY](#textually)*
-
-*Antonyms: [INTEGER](#integer), [INTEGERS](#integers), [NUMBER](#number), [NUMBERS](#numbers), [NUMERICAL](#numerical), [NUMERICALLY](#numerically)*
+See [ASCII](#ascii)
 
 ## TEXTUALLY
 
-Sets the IO flag to "character" mode. All subsequent input and output operations will operate on characters.
-
-*Synonyms: [ASCII](#ascii), [CHARACTER](#character), [CHARACTERS](#characters), [STRING](#string), [STRINGS](#strings), [TEXT](#text), [TEXTS](#texts), [TEXTUAL](#textual), [TEXTUALLY](#textually)*
-
-*Antonyms: [INTEGER](#integer), [INTEGERS](#integers), [NUMBER](#number), [NUMBERS](#numbers), [NUMERICAL](#numerical), [NUMERICALLY](#numerically)*
+See [ASCII](#ascii)
 
 ## THIRTEEN
 
@@ -1878,23 +1110,15 @@ Pushes the literal number 3 onto the value stack. If executed backwards, pushes 
 
 ## TIMES
 
-Pops two values, multiplies them together, and pushes the result.
-
-*Synonyms: [MULTIPLIED](#multiplied), [MULTIPLIES](#multiplies), [MULTIPLY](#multiply), [MULTIPLYING](#multiplying), [OF](#of), [TIMES](#times)*
-
-*Antonyms: [BY](#by), [DIVIDE](#divide), [DIVIDED](#divided), [DIVIDES](#divides), [DIVIDING](#dividing), [DIVISION](#division), [DIVISIONS](#divisions), [MODULO](#modulo), [QUOTIENT](#quotient), [REMAINDER](#remainder), [REMAINDERS](#remainders)*
+See [MULTIPLY](#multiply)
 
 ## TRIO
 
-Pushes the literal number 3 onto the value stack. If executed backwards, pushes the literal number -3 onto the stack.
-
-*Synonyms: [THREE](#three), [TRIO](#trio), [TRIPLE](#triple)*
+See [THREE](#three)
 
 ## TRIPLE
 
-Pushes the literal number 3 onto the value stack. If executed backwards, pushes the literal number -3 onto the stack.
-
-*Synonyms: [THREE](#three), [TRIO](#trio), [TRIPLE](#triple)*
+See [THREE](#three)
 
 ## TWELVE
 
@@ -1916,155 +1140,79 @@ Pushes the literal number 2 onto the value stack. If executed backwards, pushes 
 
 ## VOID
 
-This instruction has no effect, whether executed forward or backward.
-
-*Synonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
-
-*Antonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
+See [NOTHING](#nothing)
 
 ## VOIDED
 
-This instruction has no effect, whether executed forward or backward.
-
-*Synonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
-
-*Antonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
+See [NOTHING](#nothing)
 
 ## VOIDING
 
-This instruction has no effect, whether executed forward or backward.
-
-*Synonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
-
-*Antonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
+See [NOTHING](#nothing)
 
 ## VOIDS
 
-This instruction has no effect, whether executed forward or backward.
-
-*Synonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
-
-*Antonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
+See [NOTHING](#nothing)
 
 ## WAIT
 
-This instruction has no effect, whether executed forward or backward.
-
-*Synonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
-
-*Antonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
+See [NOTHING](#nothing)
 
 ## WAITED
 
-This instruction has no effect, whether executed forward or backward.
-
-*Synonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
-
-*Antonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
+See [NOTHING](#nothing)
 
 ## WAITING
 
-This instruction has no effect, whether executed forward or backward.
-
-*Synonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
-
-*Antonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
+See [NOTHING](#nothing)
 
 ## WAITS
 
-This instruction has no effect, whether executed forward or backward.
-
-*Synonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
-
-*Antonyms: [EMPTINESS](#emptiness), [EMPTINESS](#emptiness), [EMPTY](#empty), [NIL](#nil), [NILS](#nils), [NOTHING](#nothing), [NOTHINGNESS](#nothingness), [NULL](#null), [NULLS](#nulls), [REST](#rest), [RESTED](#rested), [RESTING](#resting), [RESTS](#rests), [STANDBY](#standby), [VOID](#void), [VOIDED](#voided), [VOIDING](#voiding), [VOIDS](#voids), [WAIT](#wait), [WAITED](#waited), [WAITING](#waiting), [WAITS](#waits)*
+See [NOTHING](#nothing)
 
 ## WITHDRAW
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## WITHDRAWAL
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## WITHDRAWALS
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## WITHDRAWING
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## WITHDRAWS
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## WITHDREW
 
-Pops one value off the storage stack and pushes it onto the value stack.
-
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
-
-*Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
+See [RETRIEVE](#retrieve)
 
 ## WITHOUT
 
-Pops two values, subtracts the first value popped from the second, and pushes the result.
-
-*Synonyms: [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
-
-*Antonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums)*
+See [SUBTRACT](#subtract)
 
 ## WRITE
 
-Pops the top of the value stack and prints it. If the IO flag is in character mode, a single character is printed, whose ASCII value is the top value on the stack. If the IO flag is in number mode, the value of the top of the stack is printed numerically in base 10.
-
-*Synonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
-
-*Antonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
+See [PRINT](#print)
 
 ## WRITES
 
-Pops the top of the value stack and prints it. If the IO flag is in character mode, a single character is printed, whose ASCII value is the top value on the stack. If the IO flag is in number mode, the value of the top of the stack is printed numerically in base 10.
-
-*Synonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
-
-*Antonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
+See [PRINT](#print)
 
 ## WRITING
 
-Pops the top of the value stack and prints it. If the IO flag is in character mode, a single character is printed, whose ASCII value is the top value on the stack. If the IO flag is in number mode, the value of the top of the stack is printed numerically in base 10.
-
-*Synonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
-
-*Antonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
+See [PRINT](#print)
 
 ## WROTE
 
-Pops the top of the value stack and prints it. If the IO flag is in character mode, a single character is printed, whose ASCII value is the top value on the stack. If the IO flag is in number mode, the value of the top of the stack is printed numerically in base 10.
-
-*Synonyms: [DISPLAY](#display), [DISPLAYED](#displayed), [DISPLAYING](#displaying), [DISPLAYS](#displays), [OUTPUT](#output), [OUTPUTS](#outputs), [OUTPUTTED](#outputted), [OUTPUTTING](#outputting), [PRINT](#print), [PRINTED](#printed), [PRINTING](#printing), [PRINTS](#prints), [WRITE](#write), [WRITES](#writes), [WRITING](#writing), [WROTE](#wrote)*
-
-*Antonyms: [INPUT](#input), [INPUTS](#inputs), [INPUTTED](#inputted), [INPUTTING](#inputting), [READ](#read), [READING](#reading), [READS](#reads), [SCAN](#scan), [SCANNED](#scanned), [SCANNING](#scanning), [SCANS](#scans)*
+See [PRINT](#print)
 
 ## ZERO
 
@@ -2074,6 +1222,4 @@ Pushes the literal number 0 onto the value stack. If executed backwards, pushes 
 
 ## ZILCH
 
-Pushes the literal number 0 onto the value stack. If executed backwards, pushes the literal number 0 onto the stack.
-
-*Synonyms: [NONE](#none), [ZERO](#zero), [ZILCH](#zilch)*
+See [ZERO](#zero)
