@@ -282,13 +282,24 @@ forward, it will only execute if the top of the stack is nonzero. If
 execute if the top of the stack is zero. Let's take a look at an
 example.
 
-       A
-       D
-       DIVISION
-       I
-       T
-       I
-       O
-    BRANCH
+     A
+     D
+     DIVISION
+     I
+     T
+     I
+    CONDITION
+     N
 
-(TODO Finish this)
+Let's suppose we just finished executing the `ADDITION` instruction
+forward, which added two numbers and placed the instruction pointer at
+`N` facing downward. We want to backtrack through the word `ADDITION`
+to find the next instruction to execute. We start at `N`, where there
+is no word. Then we check the `O`. There is a word, but it's a
+branching word. We're at the start of the word `CONDITION`, so it's a
+forward branching word. We check the top of the stack (but we don't
+pop it, simply peek). If the top of the stack is nonzero, `CONDITION`
+is executed, and we continue execution at the end of that word. If the
+top of the stack is zero, we continue backtracking through `ADDITION`,
+eventually reaching the `DIVISION` instruction. This is the only means
+of control flow branching in Acrostic.
