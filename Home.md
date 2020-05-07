@@ -6,5 +6,4 @@ Acrostic is a stack-based esoteric programming language based on
 crossword puzzles.
 
  * [[Programming in Acrostic]]
-
-(More coming soon)
+ * [[Dictionary]]
