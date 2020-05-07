@@ -269,6 +269,28 @@ onto the stack.
    onto the stack. First, the result of division (truncated toward
    zero) is pushed, then the remainder is pushed.
 
+## Flags
+
+In addition to the two stacks, the interpreter maintains a few
+globally-available flags, which can be used to manipulate the behavior
+of certain instructions. Currently, there is only one such flag that
+is exposed directly to the user. That is the IO mode flag. The
+interpreter begins with its IO set to numerical mode, which means any
+input or output statements will operate on numbers. By executing the
+`ASCII` word forward (or, equivalently, the `NUMBER` word backward),
+we can set the IO mode to ASCII mode, and any subsequent input or
+output statements will operate on individual characters, treating the
+values pushed or popped of the stack as ASCII codes.
+
+## I/O
+
+There are two basic instructions for performing input/output
+operations, and they are appropriately opposites of one another.
+ * `PRINT` / `DISPLAY` / `OUTPUT` pops a value off the stack and
+   displays it to standard output.
+ * `READ` / `SCAN` / `INPUT` gets a value from standard input and
+   pushes it onto the value stack.
+
 ## Branching
 
 There is one aspect of Acrostic evaluation that has not been discussed
@@ -303,3 +325,11 @@ is executed, and we continue execution at the end of that word. If the
 top of the stack is zero, we continue backtracking through `ADDITION`,
 eventually reaching the `DIVISION` instruction. This is the only means
 of control flow branching in Acrostic.
+
+## Next Steps
+
+Above is a basic overview of the rules of evaluation in Acrostic.
+There are instructions that were either not mentioned above or simply
+glossed over, and nearly every word mentioned above has additional
+synonyms. A full list of all such words and synonyms can be found at
+[[Dictionary]].
