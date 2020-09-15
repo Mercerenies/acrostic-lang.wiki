@@ -18,9 +18,9 @@ See [ONE](#one)
 
 Pops two values, adds them together, and pushes the result.
 
-*Synonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums), [TALLIED](#tallied), [TALLIES](#tallies), [TALLY](#tally), [TALLYING](#tallying), [TOTAL](#total), [TOTALED](#totaled), [TOTALING](#totaling), [TOTALS](#totals)*
+*Synonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [PLUS](#plus), [SUM](#sum), [SUMMATION](#summation), [SUMMATIONS](#summations), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums), [TALLIED](#tallied), [TALLIES](#tallies), [TALLY](#tally), [TALLYING](#tallying), [TOTAL](#total), [TOTALED](#totaled), [TOTALING](#totaling), [TOTALS](#totals)*
 
-*Antonyms: [DEDUCT](#deduct), [DEDUCTED](#deducted), [DEDUCTING](#deducting), [DEDUCTION](#deduction), [DEDUCTIONS](#deductions), [DEDUCTS](#deducts), [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
+*Antonyms: [DEDUCT](#deduct), [DEDUCTED](#deducted), [DEDUCTING](#deducting), [DEDUCTION](#deduction), [DEDUCTIONS](#deductions), [DEDUCTS](#deducts), [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [MINUS](#minus), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
 
 ## ADDED
 
@@ -50,7 +50,7 @@ See [DUPLICATE](#duplicate)
 
 Sets the IO flag to "character" mode. All subsequent input and output operations will operate on characters.
 
-*Synonyms: [ASCII](#ascii), [CHARACTER](#character), [CHARACTERS](#characters), [HIEROGLYPH](#hieroglyph), [HIEROGLYPHIC](#hieroglyphic), [HIEROGLYPHICS](#hieroglyphics), [HIEROGLYPHS](#hieroglyphs), [MONOGRAM](#monogram), [MONOGRAMMED](#monogrammed), [MONOGRAMMING](#monogramming), [MONOGRAMS](#monograms), [STRING](#string), [STRINGS](#strings), [TEXT](#text), [TEXTS](#texts), [TEXTUAL](#textual), [TEXTUALLY](#textually)*
+*Synonyms: [ASCII](#ascii), [CHARACTER](#character), [CHARACTERS](#characters), [HIEROGLYPH](#hieroglyph), [HIEROGLYPHIC](#hieroglyphic), [HIEROGLYPHICS](#hieroglyphics), [HIEROGLYPHS](#hieroglyphs), [MONOGRAM](#monogram), [MONOGRAMMED](#monogrammed), [MONOGRAMMING](#monogramming), [MONOGRAMS](#monograms), [STRING](#string), [STRINGS](#strings), [SYMBOL](#symbol), [SYMBOLIC](#symbolic), [SYMBOLS](#symbols), [TEXT](#text), [TEXTS](#texts), [TEXTUAL](#textual), [TEXTUALLY](#textually)*
 
 *Antonyms: [INTEGER](#integer), [INTEGERS](#integers), [NUMBER](#number), [NUMBERS](#numbers), [NUMERICAL](#numerical), [NUMERICALLY](#numerically)*
 
@@ -126,7 +126,7 @@ See [BLACKJACK](#blackjack)
 
 This instruction is a no-op when executed. However, during backtracking, this word will be ignored if the top value of the stack is zero. If used backwards, this word will be ignored if the top value of the stack is nonzero. If the stack is empty, a branch will never be taken, either forward or backward.
 
-*Synonyms: [ASSUMING](#assuming), [BRANCH](#branch), [BRANCHED](#branched), [BRANCHES](#branches), [BRANCHING](#branching), [CASE](#case), [CASES](#cases), [CONDITION](#condition), [CONDITIONAL](#conditional), [CONDITIONALLY](#conditionally), [CONDITIONALS](#conditionals), [CONDITIONS](#conditions), [IF](#if), [NECESSARILY](#necessarily), [PROVIDED](#provided), [WHEN](#when), [WHENEVER](#whenever)*
+*Synonyms: [ASSUMING](#assuming), [BRANCH](#branch), [BRANCHED](#branched), [BRANCHES](#branches), [BRANCHING](#branching), [CASE](#case), [CASES](#cases), [CONDITION](#condition), [CONDITIONAL](#conditional), [CONDITIONALLY](#conditionally), [CONDITIONALS](#conditionals), [CONDITIONS](#conditions), [CONTINGENCIES](#contingencies), [CONTINGENCY](#contingency), [CONTINGENT](#contingent), [IF](#if), [NECESSARILY](#necessarily), [PROVIDED](#provided), [WHEN](#when), [WHENEVER](#whenever)*
 
 ## BRANCHED
 
@@ -200,11 +200,27 @@ See [ADD](#add)
 
 See [ADD](#add)
 
+## COMMENCE
+
+See [START](#start)
+
+## COMMENCED
+
+See [START](#start)
+
 ## COMMENCEMENT
 
 See [START](#start)
 
 ## COMMENCEMENTS
+
+See [START](#start)
+
+## COMMENCES
+
+See [START](#start)
+
+## COMMENCING
 
 See [START](#start)
 
@@ -225,6 +241,18 @@ See [BRANCH](#branch)
 See [BRANCH](#branch)
 
 ## CONDITIONS
+
+See [BRANCH](#branch)
+
+## CONTINGENCIES
+
+See [BRANCH](#branch)
+
+## CONTINGENCY
+
+See [BRANCH](#branch)
+
+## CONTINGENT
 
 See [BRANCH](#branch)
 
@@ -460,6 +488,14 @@ See [TWELVE](#twelve)
 
 See [TWELVE](#twelve)
 
+## DUET
+
+See [TWO](#two)
+
+## DUETS
+
+See [TWO](#two)
+
 ## DUO
 
 See [TWO](#two)
@@ -578,7 +614,7 @@ Finishing word. This marks the entrypoint of the program (backwards) and, when e
 
 *Synonyms: [DENOUEMENT](#denouement), [DENOUEMENTS](#denouements), [END](#end), [ENDED](#ended), [ENDING](#ending), [ENDS](#ends), [EPILOGUE](#epilogue), [EPILOGUES](#epilogues), [FINAL](#final), [FINALE](#finale), [FINALIZE](#finalize), [FINALIZED](#finalized), [FINALIZES](#finalizes), [FINALIZING](#finalizing), [FINISH](#finish), [FINISHED](#finished), [FINISHES](#finishes), [FINISHING](#finishing), [RESOLUTION](#resolution), [RESOLUTIONS](#resolutions)*
 
-*Antonyms: [BEGAN](#began), [BEGIN](#begin), [BEGINNING](#beginning), [BEGINS](#begins), [BEGUN](#begun), [COMMENCEMENT](#commencement), [COMMENCEMENTS](#commencements), [INAUGURATION](#inauguration), [INAUGURATIONS](#inaugurations), [INCEPTION](#inception), [INCEPTIONS](#inceptions), [INITIATE](#initiate), [INITIATED](#initiated), [INITIATES](#initiates), [INITIATING](#initiating), [INITIATION](#initiation), [INITIATIONS](#initiations), [PROLOGUE](#prologue), [PROLOGUES](#prologues), [START](#start), [STARTED](#started), [STARTING](#starting), [STARTS](#starts)*
+*Antonyms: [BEGAN](#began), [BEGIN](#begin), [BEGINNING](#beginning), [BEGINS](#begins), [BEGUN](#begun), [COMMENCE](#commence), [COMMENCED](#commenced), [COMMENCEMENT](#commencement), [COMMENCEMENTS](#commencements), [COMMENCES](#commences), [COMMENCING](#commencing), [INAUGURATION](#inauguration), [INAUGURATIONS](#inaugurations), [INCEPTION](#inception), [INCEPTIONS](#inceptions), [INITIATE](#initiate), [INITIATED](#initiated), [INITIATES](#initiates), [INITIATING](#initiating), [INITIATION](#initiation), [INITIATIONS](#initiations), [PROLOGUE](#prologue), [PROLOGUES](#prologues), [START](#start), [STARTED](#started), [STARTING](#starting), [STARTS](#starts)*
 
 ## ENDED
 
@@ -792,7 +828,11 @@ See [RETRIEVE](#retrieve)
 
 Pushes the literal number 144 onto the value stack. If executed backwards, pushes the literal number -144 onto the stack.
 
-*Synonyms: [GROSS](#gross)*
+*Synonyms: [GROSS](#gross), [GROSSES](#grosses)*
+
+## GROSSES
+
+See [GROSS](#gross)
 
 ## HANG
 
@@ -994,6 +1034,10 @@ Pushes the literal number 1000000 onto the value stack. If executed backwards, p
 
 See [MILLION](#million)
 
+## MINUS
+
+See [SUBTRACT](#subtract)
+
 ## MIRROR
 
 See [DUPLICATE](#duplicate)
@@ -1140,7 +1184,7 @@ Sets the IO flag to "number" mode. All subsequent input and output operations wi
 
 *Synonyms: [INTEGER](#integer), [INTEGERS](#integers), [NUMBER](#number), [NUMBERS](#numbers), [NUMERICAL](#numerical), [NUMERICALLY](#numerically)*
 
-*Antonyms: [ASCII](#ascii), [CHARACTER](#character), [CHARACTERS](#characters), [HIEROGLYPH](#hieroglyph), [HIEROGLYPHIC](#hieroglyphic), [HIEROGLYPHICS](#hieroglyphics), [HIEROGLYPHS](#hieroglyphs), [MONOGRAM](#monogram), [MONOGRAMMED](#monogrammed), [MONOGRAMMING](#monogramming), [MONOGRAMS](#monograms), [STRING](#string), [STRINGS](#strings), [TEXT](#text), [TEXTS](#texts), [TEXTUAL](#textual), [TEXTUALLY](#textually)*
+*Antonyms: [ASCII](#ascii), [CHARACTER](#character), [CHARACTERS](#characters), [HIEROGLYPH](#hieroglyph), [HIEROGLYPHIC](#hieroglyphic), [HIEROGLYPHICS](#hieroglyphics), [HIEROGLYPHS](#hieroglyphs), [MONOGRAM](#monogram), [MONOGRAMMED](#monogrammed), [MONOGRAMMING](#monogramming), [MONOGRAMS](#monograms), [STRING](#string), [STRINGS](#strings), [SYMBOL](#symbol), [SYMBOLIC](#symbolic), [SYMBOLS](#symbols), [TEXT](#text), [TEXTS](#texts), [TEXTUAL](#textual), [TEXTUALLY](#textually)*
 
 ## NUMBERS
 
@@ -1186,7 +1230,7 @@ See [POP](#pop)
 
 Pushes the literal number 1 onto the value stack. If executed backwards, pushes the literal number -1 onto the stack.
 
-*Synonyms: [ACE](#ace), [ACES](#aces), [ONE](#one), [ONES](#ones), [PENNIES](#pennies), [PENNY](#penny), [SINGLE](#single), [SINGLES](#singles), [SINGLETON](#singleton), [SINGLETONS](#singletons), [SINGULAR](#singular), [UNIT](#unit), [UNITS](#units), [UNO](#uno)*
+*Synonyms: [ACE](#ace), [ACES](#aces), [ONE](#one), [ONES](#ones), [PENNIES](#pennies), [PENNY](#penny), [SINGLE](#single), [SINGLES](#singles), [SINGLETON](#singleton), [SINGLETONS](#singletons), [SINGULAR](#singular), [SOLO](#solo), [UNIT](#unit), [UNITS](#units), [UNO](#uno)*
 
 ## ONES
 
@@ -1239,6 +1283,10 @@ See [ONE](#one)
 ## PENNY
 
 See [ONE](#one)
+
+## PLUS
+
+See [ADD](#add)
 
 ## POP
 
@@ -1502,11 +1550,19 @@ See [NOTHING](#nothing)
 
 See [NOTHING](#nothing)
 
+## RETRIEVAL
+
+See [RETRIEVE](#retrieve)
+
+## RETRIEVALS
+
+See [RETRIEVE](#retrieve)
+
 ## RETRIEVE
 
 Pops one value off the storage stack and pushes it onto the value stack.
 
-*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+*Synonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVAL](#retrieval), [RETRIEVALS](#retrievals), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
 
 *Antonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
 
@@ -1646,6 +1702,10 @@ Pushes the literal number 60 onto the value stack. If executed backwards, pushes
 
 *Synonyms: [SIXTIES](#sixties), [SIXTY](#sixty)*
 
+## SOLO
+
+See [ONE](#one)
+
 ## STALL
 
 See [NOTHING](#nothing)
@@ -1670,7 +1730,7 @@ See [NOTHING](#nothing)
 
 Starting word. This marks the entrypoint of the program and, when executed backward, terminates the program.
 
-*Synonyms: [BEGAN](#began), [BEGIN](#begin), [BEGINNING](#beginning), [BEGINS](#begins), [BEGUN](#begun), [COMMENCEMENT](#commencement), [COMMENCEMENTS](#commencements), [INAUGURATION](#inauguration), [INAUGURATIONS](#inaugurations), [INCEPTION](#inception), [INCEPTIONS](#inceptions), [INITIATE](#initiate), [INITIATED](#initiated), [INITIATES](#initiates), [INITIATING](#initiating), [INITIATION](#initiation), [INITIATIONS](#initiations), [PROLOGUE](#prologue), [PROLOGUES](#prologues), [START](#start), [STARTED](#started), [STARTING](#starting), [STARTS](#starts)*
+*Synonyms: [BEGAN](#began), [BEGIN](#begin), [BEGINNING](#beginning), [BEGINS](#begins), [BEGUN](#begun), [COMMENCE](#commence), [COMMENCED](#commenced), [COMMENCEMENT](#commencement), [COMMENCEMENTS](#commencements), [COMMENCES](#commences), [COMMENCING](#commencing), [INAUGURATION](#inauguration), [INAUGURATIONS](#inaugurations), [INCEPTION](#inception), [INCEPTIONS](#inceptions), [INITIATE](#initiate), [INITIATED](#initiated), [INITIATES](#initiates), [INITIATING](#initiating), [INITIATION](#initiation), [INITIATIONS](#initiations), [PROLOGUE](#prologue), [PROLOGUES](#prologues), [START](#start), [STARTED](#started), [STARTING](#starting), [STARTS](#starts)*
 
 *Antonyms: [DENOUEMENT](#denouement), [DENOUEMENTS](#denouements), [END](#end), [ENDED](#ended), [ENDING](#ending), [ENDS](#ends), [EPILOGUE](#epilogue), [EPILOGUES](#epilogues), [FINAL](#final), [FINALE](#finale), [FINALIZE](#finalize), [FINALIZED](#finalized), [FINALIZES](#finalizes), [FINALIZING](#finalizing), [FINISH](#finish), [FINISHED](#finished), [FINISHES](#finishes), [FINISHING](#finishing), [RESOLUTION](#resolution), [RESOLUTIONS](#resolutions)*
 
@@ -1708,7 +1768,7 @@ Pops one value off the value stack and pushes it onto the storage stack.
 
 *Synonyms: [DEPOSIT](#deposit), [DEPOSITED](#deposited), [DEPOSITING](#depositing), [DEPOSITS](#deposits), [HOARD](#hoard), [HOARDED](#hoarded), [HOARDING](#hoarding), [HOARDS](#hoards), [KEEP](#keep), [KEEPING](#keeping), [KEEPS](#keeps), [KEPT](#kept), [PUT](#put), [PUTS](#puts), [PUTTING](#putting), [STASH](#stash), [STASHED](#stashed), [STASHES](#stashes), [STASHING](#stashing), [STORE](#store), [STORED](#stored), [STORES](#stores), [STORING](#storing)*
 
-*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
+*Antonyms: [FETCH](#fetch), [FETCHED](#fetched), [FETCHES](#fetches), [FETCHING](#fetching), [GET](#get), [GETS](#gets), [GETTING](#getting), [GOT](#got), [RECALL](#recall), [RECALLED](#recalled), [RECALLING](#recalling), [RECALLS](#recalls), [RECLAIM](#reclaim), [RECLAIMED](#reclaimed), [RECLAIMING](#reclaiming), [RECLAIMS](#reclaims), [RETRIEVAL](#retrieval), [RETRIEVALS](#retrievals), [RETRIEVE](#retrieve), [RETRIEVED](#retrieved), [RETRIEVES](#retrieves), [RETRIEVING](#retrieving), [WITHDRAW](#withdraw), [WITHDRAWAL](#withdrawal), [WITHDRAWALS](#withdrawals), [WITHDRAWING](#withdrawing), [WITHDRAWS](#withdraws), [WITHDREW](#withdrew)*
 
 ## STORED
 
@@ -1734,9 +1794,9 @@ See [ASCII](#ascii)
 
 Pops two values, subtracts the first value popped from the second, and pushes the result.
 
-*Synonyms: [DEDUCT](#deduct), [DEDUCTED](#deducted), [DEDUCTING](#deducting), [DEDUCTION](#deduction), [DEDUCTIONS](#deductions), [DEDUCTS](#deducts), [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
+*Synonyms: [DEDUCT](#deduct), [DEDUCTED](#deducted), [DEDUCTING](#deducting), [DEDUCTION](#deduction), [DEDUCTIONS](#deductions), [DEDUCTS](#deducts), [DIFFER](#differ), [DIFFERED](#differed), [DIFFERENCE](#difference), [DIFFERING](#differing), [DIFFERS](#differs), [MINUS](#minus), [SUBTRACT](#subtract), [SUBTRACTED](#subtracted), [SUBTRACTING](#subtracting), [SUBTRACTION](#subtraction), [SUBTRACTS](#subtracts), [WITHOUT](#without)*
 
-*Antonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [SUM](#sum), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums), [TALLIED](#tallied), [TALLIES](#tallies), [TALLY](#tally), [TALLYING](#tallying), [TOTAL](#total), [TOTALED](#totaled), [TOTALING](#totaling), [TOTALS](#totals)*
+*Antonyms: [ADD](#add), [ADDED](#added), [ADDING](#adding), [ADDITION](#addition), [ADDITIVE](#additive), [ADDS](#adds), [COMBINE](#combine), [COMBINED](#combined), [COMBINES](#combines), [COMBINING](#combining), [PLUS](#plus), [SUM](#sum), [SUMMATION](#summation), [SUMMATIONS](#summations), [SUMMED](#summed), [SUMMING](#summing), [SUMS](#sums), [TALLIED](#tallied), [TALLIES](#tallies), [TALLY](#tally), [TALLYING](#tallying), [TOTAL](#total), [TOTALED](#totaled), [TOTALING](#totaling), [TOTALS](#totals)*
 
 ## SUBTRACTED
 
@@ -1755,6 +1815,14 @@ See [SUBTRACT](#subtract)
 See [SUBTRACT](#subtract)
 
 ## SUM
+
+See [ADD](#add)
+
+## SUMMATION
+
+See [ADD](#add)
+
+## SUMMATIONS
 
 See [ADD](#add)
 
@@ -1805,6 +1873,18 @@ See [SWAP](#swap)
 ## SWITCHING
 
 See [SWAP](#swap)
+
+## SYMBOL
+
+See [ASCII](#ascii)
+
+## SYMBOLIC
+
+See [ASCII](#ascii)
+
+## SYMBOLS
+
+See [ASCII](#ascii)
 
 ## TALLIED
 
@@ -1960,7 +2040,7 @@ Pushes the literal number 20 onto the value stack. If executed backwards, pushes
 
 Pushes the literal number 2 onto the value stack. If executed backwards, pushes the literal number -2 onto the stack.
 
-*Synonyms: [COUPLE](#couple), [COUPLES](#couples), [DOUBLE](#double), [DOUBLES](#doubles), [DUO](#duo), [DYAD](#dyad), [DYADS](#dyads), [PAIR](#pair), [PAIRS](#pairs), [TWO](#two), [TWOS](#twos)*
+*Synonyms: [COUPLE](#couple), [COUPLES](#couples), [DOUBLE](#double), [DOUBLES](#doubles), [DUET](#duet), [DUETS](#duets), [DUO](#duo), [DYAD](#dyad), [DYADS](#dyads), [PAIR](#pair), [PAIRS](#pairs), [TWO](#two), [TWOS](#twos)*
 
 ## TWOS
 
@@ -2066,7 +2146,7 @@ See [PRINT](#print)
 
 Pushes the literal number 0 onto the value stack. If executed backwards, pushes the literal number 0 onto the stack.
 
-*Synonyms: [AUGHT](#aught), [AUGHTS](#aughts), [NONE](#none), [ZERO](#zero), [ZEROES](#zeroes), [ZEROS](#zeros), [ZILCH](#zilch)*
+*Synonyms: [AUGHT](#aught), [AUGHTS](#aughts), [NONE](#none), [ZERO](#zero), [ZEROES](#zeroes), [ZEROS](#zeros), [ZILCH](#zilch), [ZIP](#zip)*
 
 ## ZEROES
 
@@ -2077,5 +2157,9 @@ See [ZERO](#zero)
 See [ZERO](#zero)
 
 ## ZILCH
+
+See [ZERO](#zero)
+
+## ZIP
 
 See [ZERO](#zero)
