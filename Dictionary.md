@@ -500,6 +500,10 @@ See [TWO](#two)
 
 See [TWO](#two)
 
+## DUOS
+
+See [TWO](#two)
+
 ## DUPE
 
 See [DUPLICATE](#duplicate)
@@ -2040,7 +2044,7 @@ Pushes the literal number 20 onto the value stack. If executed backwards, pushes
 
 Pushes the literal number 2 onto the value stack. If executed backwards, pushes the literal number -2 onto the stack.
 
-*Synonyms: [COUPLE](#couple), [COUPLES](#couples), [DOUBLE](#double), [DOUBLES](#doubles), [DUET](#duet), [DUETS](#duets), [DUO](#duo), [DYAD](#dyad), [DYADS](#dyads), [PAIR](#pair), [PAIRS](#pairs), [TWO](#two), [TWOS](#twos)*
+*Synonyms: [COUPLE](#couple), [COUPLES](#couples), [DOUBLE](#double), [DOUBLES](#doubles), [DUET](#duet), [DUETS](#duets), [DUO](#duo), [DUOS](#duos), [DYAD](#dyad), [DYADS](#dyads), [PAIR](#pair), [PAIRS](#pairs), [TWO](#two), [TWOS](#twos)*
 
 ## TWOS
 
